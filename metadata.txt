@@ -1,0 +1,20 @@
+[general]
+name=FigureOne - Study Area Maps
+qgisMinimumVersion=3.28
+qgisMaximumVersion=4.99
+supportsQt6=True
+description=Publication-ready study area maps for scientific papers: open-licensed world layers, locator insets and journal column sizes.
+about=FigureOne makes the study area map of a scientific paper (usually Figure 1). Choose the layer of your study area and it finds the country and the region, draws the locator maps (globe, country, region or inset) in one of eight formats, sets projections, coordinates, scale bars, north arrow and panel letters, and gives the figure the exact width of a journal column. The world layers can be published: Natural Earth (public domain, included), detailed coast from OpenStreetMap (ODbL), administrative limits from geoBoundaries (licence of each country) and Sentinel-2 imagery from EOxCloudless 2016 (CC BY 4.0). One button copies the credits of the layers used. Exports TIFF, PNG, PDF and SVG, or opens the figure in the QGIS layout editor to finish it by hand. Interface in Spanish and English. No extra Python dependencies. The detailed coast, the administrative limits and the imagery need internet.
+version=0.3.3
+author=Daniel Ibarra-Marinas
+email=adaniel.ibarra@gmail.com
+tags=study area,study area map,location map,inset map,locator map,publication,figure,scientific paper,journal,cartography,layout,print layout,natural earth,globe
+category=Plugins
+experimental=False
+hasProcessingProvider=no
+deprecated=False
+icon=icon.png
+homepage=https://github.com/adanielibarra/figureone
+repository=https://github.com/adanielibarra/figureone
+tracker=https://github.com/adanielibarra/figureone/issues
+changelog=0.3.3: the bundled layers are split in two files. 0.3.2: panel letters can be removed, reordered or written by hand; the coati in the please wait message. 0.3.1: logo without background. 0.3.0: tool to turn the main map, by hand or aligned with the study area; new logo. 0.2.2: north arrow at the top left and scale bar at the bottom right by default; position of the panel letters; translucent, white or no background. 0.2.1: please wait message in every process, asterisk on required data. 0.2.0: eight formats to choose from, square country and region maps with more room around them, 24 north arrows plus those of QGIS and your own SVG, position of the north arrow, scale bar and legend, automatic legend, new colours, tips with sources. 0.1.0: first version.

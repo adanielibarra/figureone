@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "FigureOne - Study Area Maps"
+type: software
+version: 0.3.3
+license: GPL-2.0-or-later
+date-released: 2026-12-16
+repository-code: "https://github.com/adanielibarra/figureone"
+abstract: "FigureOne is a QGIS plugin that makes the study area map of a scientific paper (usually Figure 1). It finds the country and the region of the study area, draws the locator maps in one of eight formats, sets projections, coordinates, scale bars, north arrow and panel letters, and gives the figure the exact width of a journal column. World layers: Natural Earth (included), OpenStreetMap coast, geoBoundaries and EOxCloudless 2016 imagery. Exports TIFF, PNG, PDF and SVG. Interface in Spanish and English. No extra Python dependencies."
+keywords:
+  - QGIS
+  - QGIS plugin
+  - study area map
+  - location map
+  - cartography
+  - scientific figures
+authors:
+  - family-names: Ibarra-Marinas
+    given-names: Daniel
+    orcid: "https://orcid.org/0000-0003-3683-4456"
